@@ -782,3 +782,7 @@ body#welcome footer {
   stroke-width: 2;
   filter: drop-shadow(0 0 3px #ff9f43);
 }
+/* Neon martini cursor on the whole site */
+html, body, a, button, * {
+  cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203%20L29%203%20L16%2017%20Z%22%20stroke%3D%22%23ff2a6d%22%20stroke-width%3D%222.5%22%20fill%3D%22%231a0533%22/%3E%3Cpath%20d%3D%22M7%207%20L25%207%20L16%2016.5%20Z%22%20fill%3D%22%2305d9e8%22%20stroke%3D%22none%22%20opacity%3D%220.8%22/%3E%3Cpath%20d%3D%22M16%2017%20L16%2027%20M10%2029%20L22%2029%22%20stroke%3D%22%23ff2a6d%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M18%205%20L26%20-1%22%20stroke%3D%22%23fdf500%22%20stroke-width%3D%221.5%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2210%22%20r%3D%222.2%22%20fill%3D%22%2339ff14%22%20stroke%3D%22%231a0533%22%20stroke-width%3D%220.8%22/%3E%3C/g%3E%3C/svg%3E") 3 3, auto !important;
+}
