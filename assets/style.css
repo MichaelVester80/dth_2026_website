@@ -374,3 +374,8 @@ main td {
   75%  { text-shadow: 0 0 12px #fdf500, 0 0 40px #fdf500; }
   100% { text-shadow: 0 0 6px #ff2a6d, 0 0 18px #ff2a6d; }
 }
+
+/* References headings pulse too (made with help from Claude) */
+main h2 {
+  animation: neonPulse 6s ease-in-out infinite;
+}
