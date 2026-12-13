@@ -237,7 +237,7 @@ main img {
 /* ===== MY NEON SYNTHWAVE STYLE ===== */
 /* This neon synthwave section (everything below this comment)
    was created with help from Claude (Anthropic's AI assistant).
-   I chose the design and colours, and added the parts, and tested them myself. */
+   I chose the design and colours, and added the parts, and tested them myself (in the same copy pasting manner we have used in class). */
 
 /* 1. Each page gets its own neon colour */
 body            { --neon: #05d9e8; }  /* default: cyan */
@@ -360,4 +360,17 @@ main td {
 @keyframes gridMove {
   from { background-position: 0 0; }
   to   { background-position: 0 60px; }
+}
+
+/* Pulsing, colour-shifting headline (made with help from Claude) */
+#bannerShadow h1 {
+  animation: neonPulse 6s ease-in-out infinite;
+}
+
+@keyframes neonPulse {
+  0%   { text-shadow: 0 0 6px #ff2a6d, 0 0 18px #ff2a6d; }
+  25%  { text-shadow: 0 0 12px #c94bff, 0 0 40px #c94bff; }
+  50%  { text-shadow: 0 0 6px #05d9e8, 0 0 18px #05d9e8; }
+  75%  { text-shadow: 0 0 12px #fdf500, 0 0 40px #fdf500; }
+  100% { text-shadow: 0 0 6px #ff2a6d, 0 0 18px #ff2a6d; }
 }
