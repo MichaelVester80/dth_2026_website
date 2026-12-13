@@ -1,4 +1,4 @@
-# AI deepfake scams – Exploitation of a famous Danish doc-tor’s credibility to promote fake medicinal products
+# AI deepfake scams – Exploitation of a famous Danish doctor’s credibility to promote fake medicinal products
 
 When I first sat down to find a scam that utilizes AI to target people in Denmark, I began by searching on Google to read up on the individual such cases. I believed it would be difficult at first as I couldn’t remember any such incidents, but after reading a few cases I started to recognize several that I have personally encountered, be it on Facebook, YouTube, or just browsing the Internet in general. After this initial realization, I have decided on the following AI enabled scam due to what I determine to be the perfect intersection of circumstances for exploration throughout this paper. It is a case that I personally find despicable due to its nature, of preying on vulnerable people who find themselves in less-than-ideal health, and medically related situations, and that could have potentially horrible effects on the individuals’ well-being. 
 
