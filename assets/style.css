@@ -384,3 +384,87 @@ main h2 {
 section:has(#carouselMain) {
   display: none;
 }
+
+
+/* ===== ANIMATED SYNTHWAVE SCENE AT THE BOTTOM (made with help from Claude, an AI assistant) ===== */
+
+#synthScene {
+  position: relative;
+  height: 45vh;
+  min-height: 320px;
+  overflow: hidden;
+  background: linear-gradient(#000000 0%, #0d0221 30%, #2b0a4a 50%, #6a0dad 60%, #0d0221 60%);
+}
+
+#synthScene div {
+  position: absolute;
+}
+
+/* twinkling stars */
+#synthScene .stars {
+  inset: 0 0 40% 0;
+  background-image:
+    radial-gradient(2.5px 2.5px at 20px 30px, #ffffff, transparent),
+    radial-gradient(2px 2px at 90px 80px, #ffffff, transparent),
+    radial-gradient(2.5px 2.5px at 150px 20px, #05d9e8, transparent),
+    radial-gradient(2px 2px at 210px 110px, #ffffff, transparent),
+    radial-gradient(2.5px 2.5px at 260px 50px, #ff2a6d, transparent);
+  background-size: 300px 140px;
+  animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.3; }
+  to   { opacity: 1; }
+}
+
+/* glowing crescent moon */
+#synthScene .moon {
+  top: 10%;
+  left: 68%;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  box-shadow: inset 28px -12px 0 0 #fdf500;
+  filter: drop-shadow(0 0 12px #ff2a6d) drop-shadow(0 0 25px #c94bff);
+  animation: moonFloat 6s ease-in-out infinite alternate;
+}
+
+@keyframes moonFloat {
+  from { transform: translateY(0) rotate(-5deg); }
+  to   { transform: translateY(-12px) rotate(5deg); }
+}
+
+/* purple mountains standing on the horizon */
+#synthScene .mountains {
+  left: 0;
+  width: 100%;
+  bottom: 40%;
+}
+
+#synthScene .mountains.back {
+  height: 32%;
+  background: linear-gradient(#ff2a6d 0%, #6a0dad 35%, #1a0530 100%);
+  clip-path: polygon(0% 100%, 0% 60%, 8% 30%, 15% 55%, 24% 10%, 33% 50%, 40% 35%, 47% 70%, 55% 25%, 63% 55%, 72% 5%, 80% 45%, 88% 20%, 95% 50%, 100% 35%, 100% 100%);
+}
+
+#synthScene .mountains.front {
+  height: 18%;
+  background: linear-gradient(#c94bff 0%, #2b0a4a 50%, #0d0221 100%);
+  clip-path: polygon(0% 100%, 0% 50%, 10% 20%, 18% 60%, 28% 30%, 38% 75%, 50% 15%, 60% 65%, 70% 35%, 82% 70%, 90% 25%, 100% 55%, 100% 100%);
+}
+
+/* moving neon grid floor, same rhythm as the top banner */
+#synthScene .floor {
+  left: -50%;
+  top: 60%;
+  width: 200%;
+  height: 100%;
+  background-image:
+    linear-gradient(#ff2a6d 2px, transparent 2px),
+    linear-gradient(90deg, #ff2a6d 2px, transparent 2px);
+  background-size: 60px 60px;
+  transform: perspective(300px) rotateX(60deg);
+  transform-origin: top;
+  animation: gridMove 1.5s linear infinite;
+}
