@@ -470,3 +470,5 @@ section:has(#carouselMain) {
 }
 
 body#welcome main * { animation: neonPulse 6s ease-in-out infinite; }
+
+body#welcome #charCount { display: none; }
