@@ -474,3 +474,8 @@ body#welcome main * { animation: neonPulse 6s ease-in-out infinite; }
 body#welcome #charCount { display: none; }
 
 body#welcome main p { text-align: center; }
+
+body#welcome #bannerShadow h1 { font-size: 8rem; }
+body#welcome main { min-height: 70vh; display: flex; align-items: center; justify-content: center; }
+body#welcome main p { font-size: 3rem; text-align: center; line-height: 1.4; }
+
