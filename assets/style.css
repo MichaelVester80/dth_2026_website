@@ -233,3 +233,131 @@ main img {
   align-self: center;
   margin: 0;
 }
+
+/* ===== MY NEON SYNTHWAVE STYLE ===== */
+/* This neon synthwave section (everything below this comment)
+   was created with help from Claude (Anthropic's AI assistant).
+   I chose the design and colours, and added the parts, and tested them myself. */
+
+/* 1. Each page gets its own neon colour */
+body            { --neon: #05d9e8; }  /* default: cyan */
+body#page_one   { --neon: #39ff14; }  /* green  */
+body#page_two   { --neon: #ff2a6d; }  /* pink   */
+body#page_three { --neon: #05d9e8; }  /* cyan   */
+body#page_four  { --neon: #fdf500; }  /* yellow */
+body#page_five  { --neon: #c94bff; }  /* purple */
+
+/* 2. Black background, neon text everywhere */
+body,
+footer {
+  background-color: #000000;
+  color: var(--neon);
+}
+
+.blueText,
+main a,
+main h2,
+main h3,
+#page_two main h2 {
+  color: var(--neon);
+}
+
+h1,
+main h2 {
+  text-shadow: 0 0 8px var(--neon), 0 0 20px var(--neon);
+}
+
+footer {
+  border-top: 2px solid var(--neon);
+  box-shadow: 0 0 20px var(--neon);
+}
+
+.navLink:hover,
+#navBar > a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px var(--neon);
+}
+
+/* 3. Normal text weight for every paragraph (removes the lighter grey first paragraph) */
+main h2 + p {
+  font-weight: 300;
+}
+
+/* 4. Justified text, like "Lige margener" in Word */
+main p,
+main li {
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* 5. Tables get neon borders */
+main table {
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+main th,
+main td {
+  border: 1px solid var(--neon);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+/* 6. Animated 80s synthwave banner (sun + moving grid) */
+#pageHero {
+  background: linear-gradient(#0d0221 0%, #2b0a4a 45%, #6a0dad 60%, #0d0221 60%);
+  position: relative;
+  overflow: hidden;
+}
+
+#bannerShadow {
+  background-color: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+#bannerShadow h1 {
+  color: #ffffff;
+  font-size: 2.5em;
+  text-shadow: 0 0 10px #ff2a6d, 0 0 30px #ff2a6d;
+}
+
+/* the striped sun */
+#pageHero::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  width: 260px;
+  height: 260px;
+  transform: translate(-50%, -100%) translateY(130px);
+  border-radius: 50%;
+  background: linear-gradient(#fdf500 10%, #ff2a6d 60%, #bc13fe 100%);
+  box-shadow: 0 0 60px #ff2a6d;
+  -webkit-mask-image: linear-gradient(black 25%, transparent 25%, transparent 27%, black 27%, black 33%, transparent 33%, transparent 36%, black 36%, black 41%, transparent 41%, transparent 45%, black 45%);
+  mask-image: linear-gradient(black 25%, transparent 25%, transparent 27%, black 27%, black 33%, transparent 33%, transparent 36%, black 36%, black 41%, transparent 41%, transparent 45%, black 45%);
+  clip-path: inset(0 0 50% 0);
+  z-index: 1;
+}
+
+/* the moving neon grid floor */
+#pageHero::after {
+  content: "";
+  position: absolute;
+  left: -50%;
+  top: 60%;
+  width: 200%;
+  height: 100%;
+  background-image:
+    linear-gradient(#ff2a6d 2px, transparent 2px),
+    linear-gradient(90deg, #ff2a6d 2px, transparent 2px);
+  background-size: 60px 60px;
+  transform: perspective(300px) rotateX(60deg);
+  transform-origin: top;
+  animation: gridMove 1.5s linear infinite;
+  z-index: 0;
+}
+
+@keyframes gridMove {
+  from { background-position: 0 0; }
+  to   { background-position: 0 60px; }
+}
