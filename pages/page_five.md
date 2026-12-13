@@ -1,35 +1,27 @@
-# Open-source software: Orange Data Mining
+# AI deepfake scams – Exploitation of a famous Danish doc-tor’s credibility to promote fake medicinal products
 
-I personally use the open-source program ‘Orange Data Mining’, and I find it useful for dealing with various discourse analysis related tasks, performed during my major. Orange Data Mining is a tool for machine learning, visualization and data analysis and was initially developed in Slovenia by the Bioinformatics Laboratory at the University of Ljubljana. It is a tool that allows users to analyze data without programming knowledge, via a visual interface.
+When I first sat down to find a scam that utilizes AI to target people in Denmark, I began by searching on Google to read up on the individual such cases. I believed it would be difficult at first as I couldn’t remember any such incidents, but after reading a few cases I started to recognize several that I have personally encountered, be it on Facebook, YouTube, or just browsing the Internet in general. After this initial realization, I have decided on the following AI enabled scam due to what I determine to be the perfect intersection of circumstances for exploration throughout this paper. It is a case that I personally find despicable due to its nature, of preying on vulnerable people who find themselves in less-than-ideal health, and medically related situations, and that could have potentially horrible effects on the individuals’ well-being. 
 
-In my studies, we especially used the ‘Text Mining’ add-on, making the program very suitable for our purposes. For example, were I to research the Chinese government's official discourse concerning the EU's decision to impose tariffs on Chinese-produced electric vehicles, I would use the program to, among other things, examine recurring words and themes across the official statements. This distant reading method would help me more easily conduct qualitative discourse analysis, although applying the program to Chinese-language materials can prove a bit tricky.
+The scam / case selected deals with a form of AI-assisted medical fraud, where nefarious actors have used deepfake technology to create videos displaying impersonations of medical professionals to promote certain products that do not have any actual documented health benefits. The scam took place in 2024 and 2025, and was documented by TjekDet in two related cases where the identity of the Danish TV doctor Peter Qvortrup Geisling was exploited and misused without his consent (Gregersen, 2024; Juul, 2025).  
 
-### Week 41's five ✅
+In the first case, Geisling’s voice and mouth movements were altered and manipulated in a video to make it appear as if he recommended and promoted Sara’s Blessing’s cannabis gummies, as an alternative treatment against high blood pressure. Furthermore, the viewers were urged to purchase the product before a time-limited discount expired (Gregersen, 2024). In the second case, advertisements on Facebook targeted Danish users aged 45-65+ years. It directed them to a third-party website containing a 22 minute long deepfake video, with the characteristics of Danish Radio’s TV Avisen. The video featured a promotion of CBD capsules marketed under the name Pure Leaf, as a supposed miracle cure that could cure diabetes within just 17 hours. The viewers were once again urged to ‘ACT NOW!’, as the promotional offer would supposedly expire within ten minutes (Juul, 2025).
 
-| | Criterion | Finding |
-|---|---|---|
-| ✅ | License | The software is licensed in accordance with the GNU General Public License (GPL-3.0 or later), and it allows the users to view, edit and share the software if you follow the license rules. |
-| ✅ | Last commit | The most recent commit was made on Dec. 11, 2026, with a total of 16,155 commits. |
-| ✅ | Contributors | Its current GitHub repository lists a total of 110 contributors. |
-| ✅ | Questions | I can read that questions are being replied to, although the issues asked about might remain unsolved. |
-| ✅ | Funding | Primarily through project grants, and to a lesser degree by donations and sponsorships. |
+The exploitation of trust in medical authorities throughout these two cases, creates an intense and fake urgency that pushes the viewers to act before thinking things through. This is a common tactic in online scams. I find this type of scam especially horrendous because they potentially pose actual health risks to patients, as they may experiment with these products with undocumented health benefits, rather than using the appropriate and prescribed medical treatment. They also pose potential financial loss to the individuals, but I personally find this matter less critical in comparison (Gregersen, 2024; Juul, 2025). 
 
-I would personally not mind relying partly on this tool for my thesis. I have used it myself, and I can see the clear strength of using it as a way of conducting distant reading, as a supplement to a traditional close reading, and I would say that it grants the user a degree of overview that is otherwise difficult to obtain, especially at the beginning of a research project. 
+I find the scammers to be the central actors in this case. They lure potential future customers to the third-party websites, where these products are sold, through the use of targeted Facebook advertisements and the deepfake videos. These potential custumers are individuals suffering from various health-related problems and the obvious targets of this scam (Gregersen, 2024; Juul, 2025). But, I do not see these patients as the only victims of this crime. Both Geisling and the TV presenter Lillian Gjerulf Kretz have suffered from this misuse of their identities, while DR’s and the Danish state’s credibility, reputation, and integrity are exploited. This could undermine the institutions public trust down the line, as these cases mount, and the distinction between what is real and what is not becomes further eroded, and difficult to tell apart (Gregersen, 2024; Juul, 2025). TjekDet, which examines and exposes these scams, along with the Danish Medicines Agency (Lægemiddelstyrelsen) which warns us, the consumers, about the deceptive medical ads and provides us with a way to report them, are other relevant actors that I would like to highlight as well (Lægemiddelstyrelsen, 2025a). 
 
-In the case where I would have to abandon Orange Data Mining, I would be able to save exports of my data in various formats such as .CSV, .tab and .xlsx etc. and continue my work in other programs if necessary.
+So, what does AI change about this type of scam? Doctors’ identities have been misused before, so this is hardly new, but AI changes the persuasiveness and efficiency with which these scams can be carried out. Earlier, manipulated doctors’ statements could be written into advertisements, now, the AI-enabled deepfake technologies allow for these manipulations to manifest in the appearance and voices of famous doctors and other well-known and trusted individuals, creating the impression that products appear to be personally endorsed by these public figures (Gregersen, 2024). The creation of additional supporting ‘evidence’ is also more easily fabricated. For example, in the 2025 case, AI was used by the scammers to generate fake cured patients’ profiles on Facebook, with the additional generated picture and video ‘evidence’, recommendations, and social proof (Juul, 2025). This fabricates an illusion where both medical experts and their cured patients support a product, to an extent that I believe appears more convincing to the average Facebook user.
+
+It has been identified by the Danish Medicines Agency that the platform Facebook is one of several platforms through which illegal sales of medicines take place (Lægemiddelstyrelsen, 2025b). Authenticity verification of all medical endorsements before they are published as advertisements on Facebook could be a possible solution to this issue. But with the introduction of these verification systems, comes an additional burden on everyone involved, potentially delaying genuine health-related advertisements’ publications. Efficient health-related communication could therefore come at the expense of the reduction of the fraudulent advertisements. 
+
 
 ## References
 
-https://orangedatamining.com/
+Gregersen, K. T. (2024, 2024/09/26). "Virkelig groft": Kendte lægers ansigter misbruges i deepfake-annoncer for tvivlsom medicin. TjekDet. https://www.tjekdet.dk/faktatjek/virkelig-groft-kendte-laegers-ansigter-misbruges-i-deepfake-annoncer-tvivlsom-medicin
 
-https://github.com/biolab/orange3
+Juul, M. A. K. (2025, 2025/07/29). Kurér din diabetes på 17 timer: Svindlere misbruger kendt læges identitet i deepfake-video. TjekDet. https://www.tjekdet.dk/fup-og-spam/kurer-din-diabetes-paa-17-timer-svindlere-misbruger-kendt-laeges-identitet-i-deepfake
 
-https://github.com/biolab/orange3/blob/master/LICENSE
+Lægemiddelstyrelsen. (2025a, 2025/08/21). Advarsel imod hjemmesider og opslag på sociale medier med misbrug af Lægemiddelstyrelsens logo. https://laegemiddelstyrelsen.dk/da/nyheder/2025/advarsel-imod-hjemmesider-og-opslag-paa-sociale-medier-med-misbrug-af-laegemiddelstyrelsens-logo/
 
-https://orange3-text.readthedocs.io/en/latest/
+Lægemiddelstyrelsen. (2025b, 2025/09/04). Ulovlig handel med forfalsket medicin er i vækst i EU og udgør en risiko for folkesundheden. https://laegemiddelstyrelsen.dk/da/nyheder/2025/ulovlig-handel-med-forfalsket-medicin-er-i-vaekst-i-eu-og-udgoer-en-risiko-for-folkesundheden/
 
-https://github.com/biolab/orange3/issues/7371 
-
-https://github.com/sponsors/biolab 
-
-https://orangedatamining.com/widget-catalog/data/save/ 
