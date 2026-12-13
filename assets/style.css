@@ -379,3 +379,8 @@ main td {
 main h2 {
   animation: neonPulse 6s ease-in-out infinite;
 }
+
+/* Hide the template's image carousel (made with help from Claude) */
+section:has(#carouselMain) {
+  display: none;
+}
