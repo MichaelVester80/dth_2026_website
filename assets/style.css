@@ -468,3 +468,5 @@ section:has(#carouselMain) {
   transform-origin: top;
   animation: gridMove 1.5s linear infinite;
 }
+
+body#welcome main * { animation: neonPulse 6s ease-in-out infinite; }
